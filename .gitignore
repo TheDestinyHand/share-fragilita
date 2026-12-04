@@ -1,0 +1,13 @@
+# Dati SHARE: non ridistribuibili (vedi README)
+dati/*
+!dati/.gitkeep
+*.dta
+*.sas7bdat
+*.sas7bcat
+*.sas7bndx
+
+# Output e log
+output/*
+!output/.gitkeep
+*.log
+*.lst
